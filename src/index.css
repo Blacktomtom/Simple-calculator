@@ -1,0 +1,53 @@
+:root {
+  /* Theme 1 */
+  --Navy-850-main-bg: hsl(222, 26%, 31%);
+  --Navy-900-toggle-keypad-bg: hsl(223, 31%, 20%);
+  --Navy-950-screen-bg: hsl(224, 36%, 15%);
+  --Navy-700-key-bg: hsl(225, 21%, 49%);
+  --Navy-800-key-shadow: hsl(224, 28%, 35%);
+  --Red-600-key-bg-toggle: hsl(6, 63%, 50%);
+  --Red-800-key-shadow: hsl(6, 70%, 34%);
+  --Gray-200-key-bg: hsl(0, 0%, 90%);
+  --Gray-orange-400-key-shadow: hsl(28, 16%, 65%);
+
+  --Navy-text-750: hsl(221, 14%, 31%);
+  --White-text: hsl(0, 100%, 100%);
+
+  /* Theme 2 */
+  --Gray-200-main-bg: hsl(0, 0%, 90%);
+  --Gray-300-toggle-keypad-bg: hsl(0, 5%, 81%);
+  --Gray-100-screen-bg: hsl(0, 0%, 93%);
+
+  --Blue-500-key-bg: hsl(185, 42%, 37%);
+  --Blue-600-key-shadow: hsl(185, 58%, 25%);
+
+  --Orange-700-key-bg-toggle: hsl(25, 98%, 40%);
+  --Orange-800-key-shadow: hsl(25, 99%, 27%);
+
+  --Grey-200-key-bg: hsl(0, 0%, 90%);
+  --Grey-orange-450-key-shadow: hsl(35, 11%, 61%);
+
+  --Gray-text-900: hsl(60, 10%, 19%);
+  --White-text: hsl(0, 100%, 100%);
+
+  /* Theme 3 */
+  --Purple-950-main-bg: hsl(268, 75%, 9%);
+  --Purple-900-toggle-keypad-screen-bg: hsl(268, 71%, 12%);
+
+  --Purple-800-key-bg: hsl(281, 89%, 26%);
+  --Purple-400-key-shadow: hsl(285, 91%, 52%);
+
+  --Cyan-500-key-bg-toggle: hsl(176, 100%, 44%);
+  --Cyan-400-key-shadow: hsl(177, 92%, 70%);
+
+  --Purple-850-key-bg: hsl(268, 47%, 21%);
+  --Purple-750-key-shadow: hsl(290, 70%, 36%);
+
+  --Yellow-text-300: hsl(52, 100%, 62%);
+  --Blue-text-950: hsl(198, 20%, 13%);
+  --White-text: hsl(0, 100%, 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* bread */
+}

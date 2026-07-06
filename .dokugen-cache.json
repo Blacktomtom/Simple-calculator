@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "files": {
+    ".gitignore": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+    "eslint.config.js": "0197d9a843aaae267303c4d1ab1a43afad1afacc7646cdf6cf94a5af6b815fb8",
+    "index.html": "05e1c4a0dfe350c1ec64adfaf47f5e31a36b30689a05ddf31fc4035d2032af98",
+    "package.json": "f12eab3604875a868f27334965b585a6637983f4c5b0af34e57e5618df12ec46",
+    "src\\App.css": "b7e9ae073e9e94fdfae2a9b41d00ca69738427fe347e6e20a658f5bba5e1bbe9",
+    "src\\App.jsx": "526d664f41bae9a8971a0239909a77fb8a8586b50cfb8ef70c1fa21f52c7f7af",
+    "src\\index.css": "6b9f73999c140c1b475960ef8dd180930b239f0b0b527e911b86928fbac53454",
+    "src\\main.jsx": "4b4b864dbe45253425d0c925337180ec07e204295179f80f59551216f466f618",
+    "src\\pages\\dark.jsx": "79735e289c1787ce62f21d5703976d53bf5a518c14f97e07a37fa1ee93a27451",
+    "src\\pages\\light.jsx": "a9a118a6d5212786d1e076fcdfcea18e8c7626d47280cb65d978d1f73edc837f",
+    "src\\pages\\purple.jsx": "c9a5bc430ba2fcbb69e721881131c57bd4d80972f1d166228ab29a312ad979cd",
+    "vite.config.js": "1c27f1bf3b850d2242794978791faddea06ca6e90d22710331b9004f0ea99045"
+  }
+}
